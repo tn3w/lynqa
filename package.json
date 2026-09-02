@@ -1,6 +1,7 @@
 {
   "name": "lynqa",
   "version": "1.0.2",
+  "repository": "https://github.com/tn3w/lynqa",
   "license": "GPL-3.0-only",
   "type": "module",
   "main": "src/api.js",

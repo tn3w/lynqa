@@ -5,7 +5,7 @@ const src = (script?.getAttribute("src") || "").split("?")[0].replace(/\/$/, "")
 export const API = (
 	window.LYNQA_API ||
 	script?.getAttribute("data-api") ||
-	"https://api.lynqa.tn3w.dev"
+	"https://lynqa.tn3w.dev/api"
 ).replace(/\/$/, "")
 
 export const ASSET_BASE = src + "/assets/"
